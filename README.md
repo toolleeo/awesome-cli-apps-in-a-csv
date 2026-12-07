@@ -245,6 +245,7 @@ Search files and exploring directory trees to look for text or patterns (RegEx) 
 * [ugrep](https://github.com/Genivia/ugrep) - Ultra fast grep with interactive TUI, fuzzy search, boolean queries, hexdumps and more.
 * [vgrep](https://github.com/vrothberg/vgrep) - User-friendly pager for grep.
 * [zfind](https://github.com/laktak/zfind) - Search for files (even inside tar/zip/7z/rar) using a SQL-WHERE filter.
+* [SpecStream Data Catalog](https://specstream.ai/data) : 24.57M+ structured CSV datasets across 140+ families and 36 native languages covering global companies, legal subprocessors, SEC filings, and foundation grantmakers.
 
 ## <a name="text-search-replace"></a>Text search and replace (alternatives to sed)
 
