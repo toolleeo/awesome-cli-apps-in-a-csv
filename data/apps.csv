@@ -2072,6 +2072,7 @@ file-manager,Better tree,,https://github.com/LeperGnome/bt,Interactive tree-like
 science,Bibiman,https://codeberg.org/lukeflo/bibiman,,A TUI for fast and simple interacting with your BibLaTeX database.
 calc,TuringTape,,https://github.com/cmspeedrunner/TuringTape,Turing machine.
 calc,Vectro,,https://github.com/gurgeous/vectro,RPN (reversible polish notation) calculator for your terminal.
+calc,bonus-ev-calculator,https://cryptogambling.best/tools/bonus-ev-calculator/,https://github.com/Kuldar-K/bonus-ev-calculator,"Expected value of a deposit bonus under a wagering requirement: closed form plus a seeded Monte Carlo that prices the barrier at zero, the cashout cap and the sticky or parachute rules."
 networking,fwtui,,https://github.com/Beny406/fwtui,TUI built in Go to help you manage UFW rules with ease.
 dotfiles,fyora,,https://github.com/wenbang24/fyora,Intuitive declarative dotfile management.
 webdev,tldx,,https://github.com/brandonyoungdev/tldx,Domain Availability Research Tool.
@@ -2195,6 +2196,7 @@ email,Open Archiver,,https://github.com/LogicLabs-OU/OpenArchiver,"The program p
 ls,lsnotes,,https://github.com/aeilot/lsnotes,The program lets you add a description to your directories.
 git,WRKFLW,,https://github.com/bahdotsh/wrkflw,"Command-line tool for validating and executing GitHub actions workflows locally, without a full GitHub environment."
 crypto,secret_share,,https://github.com/scosman/secret_share,The program allows you to share messages (secrets and passwords) securely with a CLI.
+crypto,provably-fair-verifier,https://cryptogambling.best/tools/provably-fair-verifier/,https://github.com/Kuldar-K/provably-fair-verifier,"Recompute HMAC-SHA256 provably fair results for dice and crash games from the server seed, the client seed and the nonce."
 shells,sshrc,,https://github.com/cdown/sshrc,The program works just like ssh while also sourcing your local sshrc configuration file upon logging in remotely.
 ai,AskOra,,https://github.com/rosettadb/askora,"Unified Python CLI interacting with multiple AI providers sending prompts and getting structured AI responses, all from your terminal."
 todo-manager,Togo,,https://github.com/prime-run/togo,A fast and simple terminal-based task and todo manager built in go.
