@@ -258,6 +258,7 @@ games,crappybird-py,,https://github.com/JonPizza/crappybird-py,Flappy bird.
 science,conrad,,https://github.com/vinayak-mehta/conrad,Track conferences and meetups.
 note-taking,dn,,https://github.com/tomlockwood/dn,Daily notes command line tool.
 git,onefetch,,https://github.com/o2sh/onefetch,Git repository summary on your terminal.
+git,gitscope,https://feynman-13.github.io/gitscope/,https://github.com/Feynman-13/gitscope,"Zero-dependency CLI that turns a git repository into a self-contained interactive HTML map with a treemap, commit timeline, contributor leaderboard, and an SVG share poster."
 data-management-json,jtc,,https://github.com/ldn-softdev/jtc,JSON manipulation and transformation.
 email,NeoMutt,https://neomutt.org/,https://github.com/neomutt/neomutt,Patched and up-to-dated mutt fork.
 cheatsheet,kmdr-cli,,https://github.com/ediardo/kmdr-cli,The CLI tool for explaining commands from your terminal.
