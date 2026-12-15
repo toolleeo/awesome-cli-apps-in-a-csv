@@ -1476,6 +1476,7 @@ package-manager,krew,https://krew.sigs.k8s.io/,https://github.com/kubernetes-sig
 devops,kubectx,https://kubectx.dev/,https://github.com/ahmetb/kubectx,Quickly switch between clusters and namespaces in kubectl.
 devops,kubefwd,https://kubefwd.com,https://github.com/txn2/kubefwd,Bulk port forwarding Kubernetes services to localhost with unique IPs per service and interactive TUI.
 package-manager,mise,https://mise.jdx.dev/,https://github.com/jdx/mise,"A development environment setup tool: dev tools, env vars, and task runner. Like `asdf` + `direnv` + `make`."
+package-manager,sdkmate,,https://github.com/borenchan/sdkmate,"Cross-platform SDK version manager for 40+ dev toolchains (Java, Node.js, Python, Go, ...) with symlink-based switching, project-level version pinning, and a native GPUI desktop app."
 devops,stern,,https://github.com/stern/stern,Multi pod and container log tailing for Kubernetes.
 git,gh,https://cli.github.com/,https://github.com/cli/cli,"GitHub's official tool to manage repos, issues, projects, gists and much more."
 cheatsheet,tlrc,https://tldr.sh/tlrc/,https://github.com/tldr-pages/tlrc,Official tldr client written in Rust.
