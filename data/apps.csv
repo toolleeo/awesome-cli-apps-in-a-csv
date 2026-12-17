@@ -2183,6 +2183,7 @@ utility,loopctl,,https://github.com/Karvy-Singh/loopctl,The program allows you t
 ai-cli-commands,Ollamacode CLI,,https://github.com/tooyipjee/ollamacode,The program creates a Python script from natural language and execute it automatically.
 git,gh-repo-man,,https://github.com/2KAbhishek/gh-repo-man,"GitHub CLI extension that allows developers to browse, clone and work with multiple repositories interactively."
 music,Podcli,,https://github.com/Air08/Podcli,"Terminal Based Podcast Client with search, subscription management, and playback features."
+music,sonora-tui,,https://github.com/ColinTenaguillo/sonora-tui,"Music player for TIDAL, Spotify, Apple Music, Deezer, YouTube Music, Subsonic/Navidrome, Jellyfin and local files, with hi-res and gapless playback, synced lyrics and scrobbling."
 git,GiTerm,,https://github.com/isene/GiTerm,"Git and GitHub TUI application (browse repositories, manage issues and pull requests and perform Git operations from the terminal)."
 funny,Splash,,https://github.com/joshi4/splash,Program that adds color to your logs to make them easier to read.
 backup,qbak,,https://github.com/andreas-glaser/qbak,A single-command backup helper for Linux and POSIX systems written in Rust; The program creates timestamped backup copies of files and directories with zero configuration.
