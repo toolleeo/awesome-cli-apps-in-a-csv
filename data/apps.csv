@@ -947,6 +947,7 @@ financial,bits,,https://github.com/jtraub91/bits,CLI tool and pure Python librar
 flashcard,tui-deck,,https://github.com/mebitek/tui-deck,A TUI frontend for Nextcloud Deck app.
 copilot,Yai,,https://github.com/ekkinox/yai,"Yai (your AI) is an assistant for your terminal, using OpenAI ChatGPT to build and run commands for you."
 todo-manager,td,,https://github.com/wolandark/td,Simple & elegant To Do list manager written In Bash.
+ai,computer-use-mini,https://joenayer.github.io/computer-use-mini/,https://github.com/joenayer/computer-use-mini,"Single-binary Rust MCP server and CLI for cross-platform desktop and signed-in Chrome automation (crates.io: mini-mcpd)."
 ai,gpterm,,https://github.com/MakisChristou/gpterm,Yet another command-line ChatGPT frontend written in Rust.
 utility,fzf-tab-completion,,https://github.com/lincheney/fzf-tab-completion,Tab completion using fzf.
 writing,Grammatical,,https://github.com/pncnmnp/grammatical,Corrects the spelling and grammar of your text using ChatGPT.
