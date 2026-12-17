@@ -735,6 +735,7 @@ online,Awesome Finder,,https://github.com/mingrammer/awesome-finder,Search the a
 networking,Seashells,https://seashells.io/,https://github.com/anishathalye/seashells,Pipe output to the web.
 utility,movie,,https://github.com/mayankchd/movie,A CLI for getting information about a movie and comparing two movies.
 diff,diff2html-cli,,https://github.com/rtfpessoa/diff2html-cli,Parse git diffs as JSON and generate pretty HTML.
+diff,DiffDeck,,https://github.com/ParthJadhav/DiffDeck,Open a Git diff in a local browser and export line comments with the surrounding code.
 webdev,HTTPie,,https://github.com/httpie/httpie,HTTPie for Terminal: human-friendly CLI HTTP client for the API era.
 webdev,Discharge,,https://github.com/brandonweiss/discharge,Deploy static websites to Amazon S3.
 webdev,Reachable,,https://github.com/italolelis/reachable,Check if a domain is up.
