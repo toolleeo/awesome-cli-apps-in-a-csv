@@ -1,4 +1,5 @@
 category,name,homepage,git,description
+ai,Pitstop,https://jackpas23.github.io/pitstop/,https://github.com/jackpas23/pitstop,Run a queue of Claude Code tasks in fresh contexts or resume one long task from local checkpoints in tmux.
 programming,termfu,,https://github.com/jvalcher/termfu,A multi-language debugger frontend that allows users to create and switch between custom layouts.
 productivity,h-m-m,,https://github.com/nadrad/h-m-m,"h-m-m (pronounced like the interjection ""hmm"") is a simple, fast, keyboard-centric terminal-based tool for working with mind maps."
 productivity,telert,https://github.com/navig-me/telert,https://github.com/navig-me/telert,"Lightweight CLI and Python utility that sends alerts (Telegram, Slack, Teams, Desktop, Audio) when commands complete."
