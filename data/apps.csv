@@ -2137,6 +2137,7 @@ file-dir-cleanup,doggo,,https://github.com/0nsh/doggo,"CLI tool that uses AI to 
 time-tracker,Hammerclock,,https://github.com/itworks99/hammerclock,TUI chess clock and phase tracker application for tabletop games.
 ai,CarthageAI,,https://github.com/alaadotcom/CarthageAI,Multi-provider AI terminal assistant for developers and AI enthusiasts.
 data-management-json,Konfigo,,https://github.com/ebogdum/konfigo,"Command-line tool designed to work with multiple configuration file formats like JSON, YAML, TOML."
+data-management-json,sqljsonl,,https://github.com/chuanfeng-he/sqljsonl,"Zero-dependency CLI and local web studio to query JSONL and NDJSON files with full SQL joins, automatic nested schema inference, and FTS5 full-text search."
 ai,Browser CLI,,https://github.com/browsemake/browser-cli,AI agent browser automation tool.
 copilot,Smart-Shell,,https://github.com/Lusan-sapkota/smart-shell,Intelligent terminal assistant that converts natural language into executable Bash or Zsh commands using Gemini AI model via google-genai SDK.
 email,gmailtail,,https://github.com/c4pt0r/gmailtail,"Command-line tool to monitor Gmail messages and output the as JSON; The program in designed for automation, monitoring and integration with other tools."
