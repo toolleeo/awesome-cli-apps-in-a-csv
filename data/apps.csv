@@ -913,6 +913,7 @@ cheatsheet,ManPDF & ManWEB,,https://github.com/sebastiancarlos/manpdf,Read your 
 launcher,lmt,,https://github.com/Rohansjamadagni/lmt,"A program that can be used to run applications with resource limits enforced using cgroupsv2 on Linux; it allows setting limits on CPU usage, memory usage, and the number of cores for a process."
 file-watch,rwatch,,https://github.com/davidhfrankelcodes/rwatch,A Rust re-implementation of the classic Unix watch command that allows you to run a command repeatedly and watch its output.
 video,FFMPerative,,https://github.com/remyxai/FFMPerative,"Powered by Large Language Models (LLMs) through an intuitive chat interface, now you can compose video edits in natural language."
+video,OrkasVideoStudio,,https://github.com/Orkas-AI/Orkas-VideoStudio.git,"CLI for coding agents to trim footage, add captions, and render an MP4 locally."
 monitor,Batfetch,,https://github.com/ashish-kus/batfetch,A command-line tool that displays detailed information about the battery of your device in a clean and organized way.
 music,musicScraper,,https://github.com/mBaratta96/musicScraper,"CLI tool for scraping information from musical websites (Rateyourmusic, Metal Archives), with nice album ASCII art."
 terminal-mux,tmux-session,,https://github.com/BartSte/tmux-session,Manage tmux sessions using fzf.
