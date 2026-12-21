@@ -1535,6 +1535,7 @@ typing,tt,,https://github.com/lemnos/tt,A terminal based typing test.
 graphics,LinuxSSTool,,https://github.com/DatCodeMania/LinuxSSTool,A simple script that takes a screenshot and adds a gradated border using ImageMagick.
 time-tracker,hours,,https://github.com/dhth/hours,A no-frills time tracking toolkit for command line nerds.
 graphics,rimage,,https://github.com/SalOne22/rimage,A powerful Rust image optimization CLI tool.
+graphics,Maestro Creative Check,,https://github.com/timkeeeeeen/maestro-creative-check,Checks folders of JPG and PNG exports against [Facebook and Instagram image specifications](https://maestrogtm.com/facebook-ad-sizes/) and reports failed placements and duplicate files as CSV or JSON.
 ai,cha,,https://github.com/MehmetMHY/cha,A simple CLI chat tool to easily interface with OpenAI's models.
 games,cheezee,,https://github.com/detectivekaktus/cheezee,Chess TUI client built for Linux.
 vm,Pocker,,https://github.com/pommee/Pocker,"Pocker is a TUI tool to help with docker related tasks, such as view containers/images, manage status of containers, see logs, attributes, environment variables and container statistics, filter logs based on keywords, start shell inside a container."
