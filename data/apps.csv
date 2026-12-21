@@ -649,6 +649,7 @@ package-manager,asdf,https://asdf-vm.com/,https://github.com/asdf-vm/asdf,Manage
 shells,Cat9,,https://github.com/letoram/cat9,"Cat9 is a user shell script for LASH - a command-line shell that discriminates against terminal emulators, written in Lua."
 productivity,speedread,,https://github.com/pasky/speedread,A simple terminal-based open source Spritz-alike filter that shows input text as a per-word RSVP (rapid serial visual presentation) aligned on optimal reading points.
 online,pockyt,,https://github.com/achembarpu/pockyt,"Read, manage, and automate the collection of articles in [Pocket](https://getpocket.com), an application for managing a reading list of articles from the Internet."
+online,Maestro Ad Watch,,https://github.com/timkeeeeeen/maestro-ad-watch,Saves samples of an advertiser’s LinkedIn or Meta ads from the [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) and compares ad IDs across two snapshots to export a CSV.
 rss,Newsboat,https://newsboat.org/,https://github.com/newsboat/newsboat,An RSS/Atom feed reader for the text console. It's an actively maintained fork of Newsbeuter.
 viewers,medium-cli,,https://github.com/djadmin/medium-cli,Medium for Hackers - Read [medium.com](https://medium.com/) stories in the terminal.
 religion,bible,,https://github.com/BibleJS/BibleApp,Read the Holy Bible via the command line.
