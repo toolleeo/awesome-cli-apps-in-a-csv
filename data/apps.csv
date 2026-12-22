@@ -2174,6 +2174,7 @@ games,NCurses Pacman,,https://github.com/woodrowb96/ncurses-pacman,Terminal-base
 funny,ting,,https://github.com/dhth/ting,The program provides audio feedback on the command line.
 editors,Erys,,https://github.com/natibek/erys,Terminal Interface for Jupyter Notebooks.
 online,flashback,,https://github.com/cachebag/flashback,Find old YouTube content that the algorithm hides by searching videos from specific years.
+online,flightbyte,https://flightbyte.dev/docs/cli,https://github.com/FlightByte-dev/flightbyte-cli,"Look up flight status by flight number, watch flights, and print their webhooks or forward them to localhost. Needs a free FlightByte account."
 programming,PAR MCP Inspector TUI,,https://github.com/paulrobello/par-mcp-inspector-tui,TUI to inspect and test MCP (model context protocol) servers.
 chat,ZUSE,,https://github.com/babycommando/zuse,Minimal IRC client for the terminal written in Go with Bubbletea.
 transfer,Filebin cli,,https://github.com/mshirazkamran/filebin-api,CLI tool to share files temporarily from the terminal (share short code to download on the other machine).
