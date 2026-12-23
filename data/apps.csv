@@ -1810,6 +1810,7 @@ programming,sidem,,https://github.com/taha-yassine/sidem,TUI app that helps simp
 note-taking,numen,,https://github.com/aguiarsc/numen,Markdown-compatible AI-Powered Terminal Notepad.
 online,gh-star-timeline,,https://github.com/talwrii/gh-star-timeline,Command-line tool to keep track of historic stars on github. Machine-useable output.
 ai,mcp-manager,,https://github.com/nstebbins/mcp-manager,CLI tool for managing Model Context Protocol (MCP) servers in one place & using them across them different clients.
+ai,Taskade CLI,https://www.taskade.com/docs/mcp,https://github.com/taskade/cli,"Connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server, shows each change first, and finds out why a connection fails."
 webdev,restbook,,https://github.com/shalev007/restbook,RestBook is an open-source CLI tool for orchestrating complex API workflows using simple YAML playbooks.
 password-manager,vault-crypt,,https://github.com/DeadSwitch404/vault-crypt,"Minimalist GPG-powered vault encryption for KeePassXC. No cloud. No traces. Just your keys, your silence, and the seal."
 viewers,mcat,,https://github.com/Skardyy/mcat,"Terminal image, video, directory, and Markdown viewer."
