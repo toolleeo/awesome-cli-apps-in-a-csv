@@ -829,7 +829,7 @@ file-renamer,mmv-c,,https://github.com/mcauley-penney/mmv-c,Interactively rename
 organizers,avail,,https://github.com/mufeez-amjad/avail,Find available times between all your calendars.
 backup,thread-safe,,https://github.com/dkaslovsky/thread-safe,Keep your favorite Twitter threads safe with a local copy.
 networking,hflow,,https://github.com/comradequinn/hflow,"A command-line, debugging http/s proxy server."
-networking,Proxy Workbench,https://davidvoitenko.github.io/proxy-workbench/,https://github.com/DavidVoitenko/proxy-workbench,"Collects free HTTP/SOCKS proxies, checks each one with a real request to your target site and serves the working ones through one rotating local proxy address."
+networking,Proxy Workbench,https://proxyworkbench.com/,https://github.com/DavidVoitenko/proxy-workbench.git,"Free open-source VPN and free proxy discovery app. Its CLI tests selected destinations and exports working proxies for authorized network tasks."
 copy-paste,Clipsync,,https://github.com/marcopaganini/clipsync,Share your clipboard across multiple machines using an MQTT service.
 copy-paste,pbproxy,,https://github.com/nikvdp/pbproxy,Send your clipboard anywhere you can ssh to.
 animation,LundukeHoliday,,https://github.com/BryanLunduke/LundukeHoliday,"A simple Bash script that shows some animated, ASCII holiday decorations in your shell."
