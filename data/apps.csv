@@ -192,6 +192,7 @@ online,arch-wiki,,https://github.com/deadhead420/arch-wiki,Search the Arch Wiki 
 text-processing,lolcat,,https://github.com/busyloop/lolcat,Ruby Gem to colorize the output of the cat command.
 calc,pdd,,https://github.com/jarun/pdd,"Tiny date, time diff calculator."
 prompt,powerline,,https://github.com/powerline/powerline,"Powerline is a statusline plugin for vim, and provides statuslines and prompts for several other applications, including zsh, bash, tmux, IPython, Awesome and Qtile."
+prompt,cxstatusline,https://cxstatusline.adrijshikhar.dev/,https://github.com/adrijshikhar/cxstatusline,"Configurable status line for OpenAI Codex CLI with context usage, Git changes, and countdowns to the 5-hour and weekly limit resets."
 online,socli,,https://github.com/gautamkrishnar/socli,Stack overflow command line client written in Python. Search and browse stack overflow without leaving the terminal
 screensaver,termsaver,http://termsaver.brunobraga.net/,,"termsaver to enjoy fancy ASCII screensavers like matrix, clock, starwars, and a couple of not-safe-for-work screens."
 data-management,dateutils,http://www.fresse.org/dateutils/,https://github.com/hroptatyr/dateutils,Dateutils are a bunch of tools that revolve around fiddling with dates and times in the command line with a strong focus on use cases that arise when dealing with large amounts of financial data.
