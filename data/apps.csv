@@ -2011,6 +2011,7 @@ connection-manager,NetworkManager,https://developer.gnome.org/NetworkManager/sta
 programming,PesterExplorer,,https://github.com/HeyItsGilbert/PesterExplorer,A TUI to explore Pester results (prints tests results as they're running).
 online,pola,,https://github.com/Sethispr/pola,"A TUI for efficiently searching skins, checking values and finding owners in Silent Assassin."
 devops,PUG,,https://github.com/leg100/pug,"TUI for Terraform (perform tasks in parallel, manage state resources, calculate costs, automatically loads workspace variable files)."
+devops,ZeroLog Pipeline Converter,https://pipeline-converter.zerolog.ch/,https://github.com/ZerologCH/pipeline-converter,"Deterministic Rust/WebAssembly CLI and local web tool for converting CI/CD configs across GitHub Actions, GitLab CI, Forgejo, Gitea, Woodpecker, Drone, and Jenkins Declarative with secret-literal redaction, DAG preview, and SARIF audit."
 science,Physics TUI,,https://github.com/ClaudioRMalvino/physics_TUI,"TUI for physics reference and calculations, providing interactive access to physics equations, definitions, and calculator organized by chapter."
 graphics,Favicon Editor,,https://github.com/xyproto/favicon-editor,Minimalist grayscale favicon editor for the terminal.
 online,sftui,,https://github.com/AdamWHY2K/steam_friends_list_tui,"Real-time command-line interface for viewing your Steam friends list (monitor online status, current games and last seen)."
