@@ -2211,6 +2211,7 @@ terminal-mux,berthd,,https://github.com/takakix2/berthd,"Persistent shell sessio
 font,sauva,,https://github.com/lusingander/sauva,Terminal Unicode explorer.
 editors,edamame,,https://github.com/mijowi/edamame,A Terminal Markdown editor that stays rendered while you edit.
 graphics,tardigrade,,https://github.com/smoothyy3/tardigrade,A creature of self-healing cells inside your terminal.
+graphics,dxf-preflight,,https://github.com/1Elona/dxf-preflight.git,Checks ASCII DXF cut paths for gaps and duplicate edges and marks defects on an SVG.
 games,chess-analyzer-tui,,https://github.com/leolaurindo/chess-analyzer-tui,"A lightweight chess.com-style analyzer. Runs with any UCI engine. Read games from your favorite chess website, file, stdin or clipboard."
 file-handling,pdfmt,,https://github.com/eifelcode/pdfmt,A command-line multi tool for the PDF tasks you keep doing again and again.
 organizers,chroncal,,https://github.com/DouglasdeMoura/chroncal,"Terminal-first calendar, todo, and journal manager with iCalendar (RFC 5545) support and CalDAV sync - CLI+TUI, local SQLite storage."
