@@ -277,6 +277,7 @@ transfer,xh,,https://github.com/ducaale/xh,xh is a friendly and fast tool for se
 git,git-peek,,https://github.com/Jarred-Sumner/git-peek,git peek is the fastest way to open a remote git repository in your local text editor.
 disk-analyzer,vizex,,https://github.com/bexxmodd/vizex,Visualize the disk space usage for every partition and media on the user's machine.
 disk-analyzer,gdu,,https://github.com/dundee/gdu,"Pretty fast disk usage analyzer written in Go. Gdu is intended primarily for SSD disks where it can fully utilize parallel processing. However, HDDs work as well, but the performance gain is not so huge."
+disk-analyzer,dsk,,https://github.com/CryogenicPlanet/dsk,"Open-source disk usage tool that answers from an index that stays up to date, so repeat queries don't rescan. Also shows which AI coding agent used the space."
 music,kord,,https://github.com/synestematic/kord,A Python framework that provides programmers with a simple API for the creation of music-based applications.
 graphics,imgcat,,https://github.com/trashhalo/imgcat,Tool to output images in the terminal. Built with bubbletea.
 science,bib.awk,,https://github.com/huijunchen9260/bib.awk,Bibliography manager written in awk.
