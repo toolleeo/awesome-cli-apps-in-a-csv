@@ -796,6 +796,7 @@ funny,pyjokes,,https://github.com/pyjokes/pyjokes,One line jokes for programmers
 music,PyRadio,,https://github.com/coderholic/pyradio,Curses based internet radio player.
 shells,cosh,,https://github.com/tomhrr/cosh,Concatenative command-line shell.
 system,sysm,,https://github.com/jafarlihi/sysm,Makes your system play custom sounds when any configured system or external event happens.
+graphics,media-ai-inspector,,https://github.com/leechuichui/media-ai-inspector,"Scan local images and videos for EXIF dates, PNG text keys and possible C2PA markers, with optional JSON output."
 graphics,Mercator,,https://github.com/mrusme/mercator,OpenStreetMap but as terminal user interface (TUI) program.
 terminal-mux,peaches,,https://github.com/KCaverly/peaches,A smart switcher for the terminal. Based on tmux.
 animation,Maze Solver,,https://github.com/Vlamonster/maze_solver_rust,"Generate, display and solve mazes in an animated way in the terminal."
