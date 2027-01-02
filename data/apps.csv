@@ -144,6 +144,7 @@ file-explorer,tree,http://mama.indstate.edu/users/ice/tree/,https://gitlab.com/O
 animation,asciicquarium,http://www.robobunny.com/projects/asciiquarium/html/,https://github.com/rgoring/asciiquarium,Enjoy the mysteries of the sea from the safety of your own terminal!
 animation,cmatrix,http://www.asty.org/cmatrix/,https://github.com/abishekvashok/cmatrix,ncurses program that display the scrolling lines found in the movie `The matrix`.
 funny,cowsay,https://en.wikipedia.org/wiki/Cowsay,https://github.com/tnalpgge/rank-amateur-cowsay,Generate an ASCII art of a cow with a bubble containing the specified message (I provide the Wikipedia link since at the moment the link to the author's homepage results to be unreachable).
+funny,just-damn,https://smresponsibilities.github.io/Damn/,https://github.com/smresponsibilities/Damn,Prints stretched variants of damn or scatters them across the desktop in a timed overlay on Windows and Linux.
 funny,cowthink,https://en.wikipedia.org/wiki/Cowsay,https://github.com/tnalpgge/rank-amateur-cowsay,"Same as `cowsay`, but uses a ""think"" bubble instead of a speech bubble."
 funny,fortune,http://software.clapper.org/fortune/,https://github.com/bmc/fortune,Generates random messages fetched from a quotation database.
 animation,Steam Locomotive,http://www.cyberciti.biz/tips/displays-animations-when-accidentally-you-type-sl-instead-of-ls.html,https://github.com/mtoyoda/sl,A steam locomotive traverses the screen from right to left if `sl` is typed instead of `ls`.
